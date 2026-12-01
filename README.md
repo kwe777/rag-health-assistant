@@ -6,6 +6,10 @@
 
 本版本基于 [alln-hank/rag-health-assistant](https://github.com/alln-hank/rag-health-assistant)，沿用原项目的 MIT 许可证。此版本调整了 Gradio 问答界面，并附带 Windows 下的 VS Code 启动配置。安装依赖后，在 VS Code 中打开仓库根目录，按 F5 可启动界面。
 
+## 界面预览
+
+![健康问答页面使用示例数据计算 BMI，右侧为会话管理面板](docs/frontend-preview.png)
+
 ## 一分钟体验
 
 ```bash
